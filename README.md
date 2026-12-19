@@ -102,50 +102,6 @@ The platform combines AI-powered generation, authentication, project management,
 
 ---
 
-# 📸 Project Preview
-
-The following section showcases the main application screens.
-
-<p align="center">
-  <img src="docs/screenshots/home.png" width="90%" alt="WebGenix Home Page" />
-  <br/>
-  <b>Home Page</b>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/dashboard.png" width="90%" alt="WebGenix Dashboard" />
-  <br/>
-  <b>User Dashboard</b>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/website-generation.png" width="90%" alt="AI Website Generation" />
-  <br/>
-  <b>AI Website Generation</b>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/editor.png" width="90%" alt="Website Editor" />
-  <br/>
-  <b>Website Editor</b>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/preview.png" width="90%" alt="Generated Website Preview" />
-  <br/>
-  <b>Generated Website Preview</b>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/pricing.png" width="90%" alt="Pricing Page" />
-  <br/>
-  <b>Pricing and Subscription</b>
-</p>
-
-> Add your actual application screenshots to `docs/screenshots/` using the filenames shown above. These image paths will not display until the files are uploaded.
-
----
-
 # 🛠️ Technology Stack
 
 <div align="center">
